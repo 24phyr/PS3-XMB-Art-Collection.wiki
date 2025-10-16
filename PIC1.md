@@ -40,4 +40,4 @@
 ![Pro Evolution Soccer 2015](PIC1/BLUS31480.PNG)
 ![FIFA 16](PIC1/BLUS31543.PNG)
 ![LOST DIMENSION](PIC1/BLUS31554.PNG)
-![Ni no Kuni: Wrath of the White Witch](BLES01555.PNG)
+
